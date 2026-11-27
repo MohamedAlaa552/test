@@ -10,3 +10,5 @@ Conflict From Master
 Conflict from Feature Login
 
 Git Edit
+
+Get from another user
